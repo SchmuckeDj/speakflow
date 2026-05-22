@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5" />
+  <meta name="theme-color" content="#0a0a0f" />
+  <title>SpeakFlow — Aprende inglés hablando con una IA que te corrige en tiempo real</title>
+  <meta name="description" content="Conversaciones reales con IA, corrección instantánea y práctica de pronunciación. SpeakFlow es el método para hablar inglés de verdad, no para memorizar." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css?v=20260522" />
+</head>
+<body>
+
+  <!-- Splash -->
+  <div id="splash" class="splash">
+    <div class="splash__inner">
+      <div class="splash__logo">
+        <span class="splash__dot"></span>
+        <span>SpeakFlow</span>
+      </div>
+      <div class="splash__bar"><div class="splash__bar-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Aurora background (mouse-reactive) -->
+  <div class="aurora" aria-hidden="true">
+    <div class="aurora__blob aurora__blob--1"></div>
+    <div class="aurora__blob aurora__blob--2"></div>
+    <div class="aurora__blob aurora__blob--3"></div>
+    <div class="aurora__grid"></div>
+  </div>
+
+  <!-- Nav -->
+  <header class="nav">
+    <a href="#" class="nav__brand">
+      <span class="nav__dot"></span>
+      <span>SpeakFlow</span>
+    </a>
+    <nav class="nav__links">
+      <a href="#how">Cómo funciona</a>
+      <a href="#features">Funciones</a>
+      <a href="#scenarios">Escenarios</a>
+      <a href="#pricing">Precios</a>
+    </nav>
+    <a href="#cta" class="btn btn--ghost">Probar gratis</a>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__inner">
+        <div class="hero__badge reveal">
+          <span class="hero__badge-pulse"></span>
+          Beta abierta · sin tarjeta
+        </div>
+
+        <h1 class="hero__title">
+          <span class="reveal" data-split>Habla inglés</span>
+          <span class="reveal hero__title--italic" data-split>de verdad,</span>
+          <span class="reveal" data-split>no de memoria.</span>
+        </h1>
+
+        <p class="hero__sub reveal">
+          Conversa con una IA que te escucha, te corrige y te empuja a sonar
+          como un nativo. Sin clases aburridas. Sin profesores incómodos.
+          Solo tú, hablando.
+        </p>
+
+        <div class="hero__cta reveal">
+          <a href="#cta" class="btn btn--primary">
+            Empezar a hablar
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#how" class="btn btn--link">Ver cómo funciona</a>
+        </div>
+
+        <div class="hero__metrics reveal">
+          <div class="metric">
+            <div class="metric__num" data-count="14">0</div>
+            <div class="metric__label">días para soltarte</div>
+          </div>
+          <div class="metric">
+            <div class="metric__num" data-count="98" data-suffix="%">0</div>
+            <div class="metric__label">de precisión en pronunciación</div>
+          </div>
+          <div class="metric">
+            <div class="metric__num" data-count="24" data-suffix="/7">0</div>
+            <div class="metric__label">profesor IA disponible</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating chat preview -->
+      <div class="hero__preview reveal" aria-hidden="true">
+        <div class="chat">
+          <div class="chat__bar">
+            <span class="chat__dot chat__dot--r"></span>
+            <span class="chat__dot chat__dot--y"></span>
+            <span class="chat__dot chat__dot--g"></span>
+            <span class="chat__title">AI Coach · Job interview</span>
+          </div>
+          <div class="chat__body">
+            <div class="msg msg--ai">
+              <div class="msg__avatar">AI</div>
+              <div class="msg__bubble">
+                Tell me about a project you're proud of.
+                <span class="msg__time">just now</span>
+              </div>
+            </div>
+            <div class="msg msg--me">
+              <div class="msg__bubble">
+                I builded a website with React last <s>mounth</s><b> month</b>.
+                <span class="msg__correction">→ <i>built</i> · <i>month</i></span>
+              </div>
+            </div>
+            <div class="msg msg--ai">
+              <div class="msg__avatar">AI</div>
+              <div class="msg__bubble">
+                Nice. Use <b>"built"</b> (past of build).
+                Now say it out loud — I'll score your pronunciation.
+                <span class="msg__time">+ 1 correction</span>
+              </div>
+            </div>
+            <div class="chat__typing">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Job interviews</span><span>·</span>
+        <span>Travel English</span><span>·</span>
+        <span>Tech & Coding</span><span>·</span>
+        <span>Gaming</span><span>·</span>
+        <span>Streaming</span><span>·</span>
+        <span>Call center</span><span>·</span>
+        <span>Remote work</span><span>·</span>
+        <span>Anime fans</span><span>·</span>
+        <span>Job interviews</span><span>·</span>
+        <span>Travel English</span><span>·</span>
+        <span>Tech & Coding</span><span>·</span>
+        <span>Gaming</span><span>·</span>
+        <span>Streaming</span><span>·</span>
+        <span>Call center</span><span>·</span>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="how">
+      <div class="section__head">
+        <span class="eyebrow reveal">El método</span>
+        <h2 class="section__title reveal" data-split>
+          Tres pasos. <i>Cero excusas.</i>
+        </h2>
+      </div>
+
+      <div class="steps">
+        <article class="step reveal">
+          <div class="step__num">01</div>
+          <h3>Elige tu escenario</h3>
+          <p>Entrevista de trabajo, viaje, partida online, llamada con cliente.
+             Tú decides el contexto. La IA construye la conversación.</p>
+        </article>
+
+        <article class="step reveal">
+          <div class="step__num">02</div>
+          <h3>Habla. En serio.</h3>
+          <p>Usa el micrófono. La IA escucha tu acento, tu gramática y tu
+             fluidez. Te responde como una persona real, no como un manual.</p>
+        </article>
+
+        <article class="step reveal">
+          <div class="step__num">03</div>
+          <h3>Mejora cada día</h3>
+          <p>Verás tus errores frecuentes, tu progreso semanal y tu score de
+             pronunciación. Sin medallas inútiles. Solo lo que importa.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FEATURES GRID -->
+    <section id="features" class="features">
+      <div class="section__head">
+        <span class="eyebrow reveal">Qué hace SpeakFlow</span>
+        <h2 class="section__title reveal" data-split>
+          Una IA que <i>te exige</i> hablar.
+        </h2>
+      </div>
+
+      <div class="grid">
+
+        <div class="card card--lg reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3a4 4 0 0 0-4 4v5a4 4 0 0 0 8 0V7a4 4 0 0 0-4-4Z"/><path d="M5 11v1a7 7 0 0 0 14 0v-1M12 19v3"/></svg>
+          </div>
+          <h3>Profesor IA conversacional</h3>
+          <p>Hablas, corrige. Pregunta, explica. Insiste hasta que lo dices
+             bien. No te juzga, no se cansa, no se aburre.</p>
+        </div>
+
+        <div class="card reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12c0-4 4-7 9-7s9 3 9 7-4 7-9 7c-1.5 0-3-.3-4.2-.8L3 21l1.8-4.5C3.6 15.2 3 13.7 3 12Z"/></svg>
+          </div>
+          <h3>Análisis de pronunciación</h3>
+          <p>Score por fonema. Detecta qué sonidos no estás pronunciando
+             y te entrena hasta arreglarlos.</p>
+        </div>
+
+        <div class="card reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+          </div>
+          <h3>Roleplay con contexto real</h3>
+          <p>"Sé un reclutador en Google", "actúa como cliente molesto",
+             "vamos a ordenar en un café en NY". Tú diriges el guion.</p>
+        </div>
+
+        <div class="card reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v12H5l-1 4V4Z"/></svg>
+          </div>
+          <h3>Lecciones generadas a tu nivel</h3>
+          <p>Sin niveles falsos. La IA mide tu inglés cada semana y
+             ajusta lo que practicas. Nada de A1 a A2 en seis meses.</p>
+        </div>
+
+        <div class="card reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 20v-2a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v2"/><circle cx="12" cy="8" r="4"/></svg>
+          </div>
+          <h3>Inglés para tu mundo</h3>
+          <p>Gaming, código, anime, streaming, call center, remoto.
+             Vocabulario que de verdad vas a usar mañana.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SCENARIOS / parallax cards -->
+    <section id="scenarios" class="scenarios">
+      <div class="section__head">
+        <span class="eyebrow reveal">Escenarios</span>
+        <h2 class="section__title reveal" data-split>
+          Practica lo que <i>de verdad</i> vas a vivir.
+        </h2>
+      </div>
+
+      <div class="scen-list">
+
+        <div class="scen reveal">
+          <div class="scen__tag">01 · Trabajo remoto</div>
+          <h3>Tu primera daily en inglés</h3>
+          <p>Un standup con tu nuevo equipo en San Francisco. La IA hace
+             de PM impaciente. Tú aprendes a decir "estoy bloqueado" sin
+             sonar inseguro.</p>
+          <div class="scen__chips">
+            <span>standup</span><span>blockers</span><span>shipping</span>
+          </div>
+        </div>
+
+        <div class="scen reveal">
+          <div class="scen__tag">02 · Entrevista</div>
+          <h3>"Tell me about yourself"</h3>
+          <p>La pregunta que arruina entrevistas. La IA actúa como
+             reclutador en una big-tech y te empuja a responder en 60
+             segundos sin "ehhh".</p>
+          <div class="scen__chips">
+            <span>recruiter</span><span>STAR method</span><span>salary talk</span>
+          </div>
+        </div>
+
+        <div class="scen reveal">
+          <div class="scen__tag">03 · Gaming & streaming</div>
+          <h3>Voice chat sin miedo</h3>
+          <p>Partida en Valorant con randoms angloparlantes. Comandos
+             rápidos, callouts, banter. Practica antes de prender el mic.</p>
+          <div class="scen__chips">
+            <span>callouts</span><span>banter</span><span>twitch chat</span>
+          </div>
+        </div>
+
+        <div class="scen reveal">
+          <div class="scen__tag">04 · Viaje</div>
+          <h3>Aeropuerto a hotel sin ayuda</h3>
+          <p>Migración, taxi, check-in, pedir indicaciones cuando el GPS
+             muere. Frases cortas que funcionan en 30 países.</p>
+          <div class="scen__chips">
+            <span>customs</span><span>uber</span><span>check-in</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL / PROOF -->
+    <section class="proof">
+      <blockquote class="proof__quote reveal" data-split>
+        <span>"Llevaba</span>
+        <span>4 años</span>
+        <span>diciendo</span>
+        <span><i>I will</i></span>
+        <span>aprender</span>
+        <span>inglés.</span>
+        <span>En 3 semanas</span>
+        <span>con SpeakFlow</span>
+        <span>tuve mi</span>
+        <span>primera</span>
+        <span>entrevista</span>
+        <span>en inglés."</span>
+      </blockquote>
+      <div class="proof__author reveal">
+        <div class="proof__avatar">M</div>
+        <div>
+          <strong>Mario R.</strong>
+          <span>Dev junior · Bogotá → ahora remoto en Lisboa</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="pricing">
+      <div class="section__head">
+        <span class="eyebrow reveal">Precios</span>
+        <h2 class="section__title reveal" data-split>
+          Empieza gratis. <i>Sigue si funciona.</i>
+        </h2>
+      </div>
+
+      <div class="plans">
+
+        <div class="plan reveal">
+          <div class="plan__name">Free</div>
+          <div class="plan__price">
+            <span class="plan__amount">$0</span>
+            <span class="plan__per">/ siempre</span>
+          </div>
+          <ul class="plan__list">
+            <li>10 mensajes de chat IA al día</li>
+            <li>2 escenarios de práctica</li>
+            <li>Score básico de pronunciación</li>
+            <li>Progreso semanal</li>
+          </ul>
+          <a href="#cta" class="btn btn--ghost btn--block">Empezar gratis</a>
+        </div>
+
+        <div class="plan plan--feat reveal">
+          <div class="plan__ribbon">Más elegido</div>
+          <div class="plan__name">Pro</div>
+          <div class="plan__price">
+            <span class="plan__amount">$9</span>
+            <span class="plan__per">/ mes</span>
+          </div>
+          <ul class="plan__list">
+            <li>Chat IA <b>ilimitado</b></li>
+            <li>Todos los escenarios + roleplay</li>
+            <li>Análisis avanzado por fonema</li>
+            <li>Lecciones personalizadas</li>
+            <li>Voz IA realista (ElevenLabs)</li>
+            <li>Certificado mensual de progreso</li>
+          </ul>
+          <a href="#cta" class="btn btn--primary btn--block">Probar 7 días gratis</a>
+        </div>
+
+        <div class="plan reveal">
+          <div class="plan__name">Team</div>
+          <div class="plan__price">
+            <span class="plan__amount">$29</span>
+            <span class="plan__per">/ mes</span>
+          </div>
+          <ul class="plan__list">
+            <li>Todo lo de Pro</li>
+            <li>Hasta 5 cuentas</li>
+            <li>Dashboard de equipo</li>
+            <li>Reportes mensuales</li>
+            <li>Soporte prioritario</li>
+          </ul>
+          <a href="#cta" class="btn btn--ghost btn--block">Hablar con ventas</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="cta" class="cta">
+      <div class="cta__inner">
+        <h2 class="cta__title reveal" data-split>
+          Tu inglés <i>no va a mejorar</i> leyendo esta página.
+        </h2>
+        <p class="cta__sub reveal">
+          Déjanos tu email. Te avisamos cuando puedas entrar a la beta.
+          Sin spam. Sin tarjeta. Sin compromiso.
+        </p>
+
+        <form class="cta__form reveal" id="waitForm" novalidate>
+          <input type="email" required placeholder="tu@email.com" aria-label="Tu email" />
+          <button type="submit" class="btn btn--primary">
+            Entrar a la beta
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+        </form>
+        <p class="cta__note" id="waitNote" hidden>Listo. Te escribimos pronto. ✦</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <span class="nav__dot"></span>
+      <span>SpeakFlow</span>
+    </div>
+    <p>© 2026 · Hecho con cariño en Santo Domingo · Demo</p>
+    <div class="footer__links">
+      <a href="#">Privacidad</a>
+      <a href="#">Términos</a>
+      <a href="mailto:hola@speakflow.app">hola@speakflow.app</a>
+    </div>
+  </footer>
+
+  <!-- Cursor follower -->
+  <div class="cursor" aria-hidden="true"></div>
+
+  <script defer src="js/main.js?v=20260522"></script>
+</body>
+</html>

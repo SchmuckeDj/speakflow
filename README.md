@@ -1,4 +1,4 @@
-# SpeakFlow — Landing premium
+# SpeakFlow
 
 ## Cómo verla en local
 1. Doble click a `index.html` → se abre en tu navegador.
